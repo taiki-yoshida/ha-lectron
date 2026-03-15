@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Lectron EV Charger",
+        "description": "Enter your Tuya device credentials for local communication.",
+        "data": {
+          "device_id": "Device ID",
+          "local_key": "Local Key",
+          "host": "IP Address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to device. Check IP address, device ID, and local key.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "total_energy": { "name": "Total Energy" },
+      "work_state": { "name": "Charging State" },
+      "charge_current_setting": { "name": "Current Setting" },
+      "power": { "name": "Power" },
+      "connection_state": { "name": "Connection State" },
+      "work_mode": { "name": "Charge Mode" },
+      "balance_energy": { "name": "Balance Energy" },
+      "session_energy": { "name": "Session Energy" },
+      "temperature": { "name": "Temperature" },
+      "firmware": { "name": "Firmware" },
+      "max_current": { "name": "Max Current Rating" }
+    },
+    "switch": {
+      "charging": { "name": "Charging" }
+    }
+  }
+}

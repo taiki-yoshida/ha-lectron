@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.har
+*.pcap
+*.apk
+*.vhdx
+apk_extract/
+context.md
+snapshot.json
